@@ -120,6 +120,14 @@
     "typescript-eslint": "^8.33.1",
     "vue": "^3.5.45"
   },
+  "overrides": {
+    "ethers": {
+      "ws": "^8.23.0"
+    },
+    "solc": {
+      "tmp": "^0.2.7"
+    }
+  },
   "publishConfig": {
     "access": "public"
   }
